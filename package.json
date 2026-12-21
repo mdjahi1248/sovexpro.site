@@ -1,0 +1,6 @@
+{
+  "name": "sovexpro-vercel",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Sovex Pro frontend for Vercel + API proxy"
+}
